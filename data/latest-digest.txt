@@ -1,13 +1,13 @@
-Jobs digest 2026-11-29: 2 new matches (83 postings scanned, 2 matched your profile)
+Jobs digest 2026-11-30: 2 new matches (64 postings scanned, 2 matched your profile)
 
- 1. Quality Engineer (Automation JS/TS) - Software Industry
-    Truelogic Software · weworkremotely · 2026-11-28 · Latin America Only
-    score 6: automation (title) +6
-    https://weworkremotely.com/remote-jobs/truelogic-software-quality-engineer-automation-js-ts-software-industry
+ 1. Manager, Business Risk and AI Automation
+    Reddit · weworkremotely · 2026-11-30 · Anywhere in the World
+    score 8: automation (title) +6, ai (title) +2
+    https://weworkremotely.com/remote-jobs/reddit-manager-business-risk-and-ai-automation
 
- 2. GTM Systems Manager
-    Keeper Security · weworkremotely · 2026-11-28 · Anywhere in the World
-    score 5: automation +3, integration +2
-    https://weworkremotely.com/remote-jobs/keeper-security-gtm-systems-manager
+ 2. Senior Full-stack Engineer (Python/React) - Advertising
+    Truelogic Software · remoteok · 2026-11-29 · Latin America
+    score 6: python (title) +6
+    https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332
 
 [dry run] nothing sent, store digest.sqlite untouched; channels: telegram
