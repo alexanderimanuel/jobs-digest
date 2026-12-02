@@ -1,13 +1,8 @@
-Jobs digest 2026-12-01: 2 new matches (70 postings scanned, 2 matched your profile)
+Jobs digest 2026-12-02: 1 new match (74 postings scanned, 1 matched your profile)
 
  1. Full-Stack Developer
     Fluence International, Inc. · remotive · 2026-11-29 · Worldwide · $3.5k–$5k/month
     score 7: automation +3, api +1, ai +1, documentation +2
     https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165
-
- 2. Senior Full-stack Engineer (Python/React) - Advertising
-    Truelogic Software · remoteok · 2026-11-29 · Latin America
-    score 6: python (title) +6
-    https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332
 
 [dry run] nothing sent, store digest.sqlite untouched; channels: telegram
