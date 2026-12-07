@@ -1,13 +1,8 @@
-Jobs digest 2026-12-06: 2 new matches (65 postings scanned, 2 matched your profile)
+Jobs digest 2026-12-07: 1 new match (63 postings scanned, 1 matched your profile)
 
- 1. Full-Stack Developer
-    Fluence International, Inc. · remotive · 2026-11-29 · Worldwide · $3.5k–$5k/month
-    score 7: automation +3, api +1, ai +1, documentation +2
-    https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165
-
- 2. AI Marketer
-    Sermo · remoteok · 2026-12-03 · Worldwide · $130,000 - $160,000
-    score 5: automation +3, ai (title) +2
-    https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497
+ 1. Senior Client Platform Engineer, Endpoint Platform & Automation
+    Dropbox · weworkremotely · 2026-12-07 · Anywhere in the World
+    score 6: automation (title) +6
+    https://weworkremotely.com/remote-jobs/dropbox-senior-client-platform-engineer-endpoint-platform-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
 [dry run] nothing sent, store digest.sqlite untouched; channels: telegram
