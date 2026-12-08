@@ -1,8 +1,8 @@
-Jobs digest 2026-12-07: 1 new match (63 postings scanned, 1 matched your profile)
+Jobs digest 2026-12-08: 1 new match (63 postings scanned, 1 matched your profile)
 
- 1. Senior Client Platform Engineer, Endpoint Platform & Automation
-    Dropbox · weworkremotely · 2026-12-07 · Anywhere in the World
-    score 6: automation (title) +6
-    https://weworkremotely.com/remote-jobs/dropbox-senior-client-platform-engineer-endpoint-platform-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+ 1. Manager, RevOps Business Automation (AI Workflows & GTM Systems)
+    Twilio · weworkremotely · 2026-12-08 · Anywhere in the World
+    score 8: automation (title) +6, ai (title) +2
+    https://weworkremotely.com/remote-jobs/twilio-manager-revops-business-automation-ai-workflows-gtm-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 
 [dry run] nothing sent, store digest.sqlite untouched; channels: telegram
