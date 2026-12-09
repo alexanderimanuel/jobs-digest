@@ -1,8 +1,8 @@
-Jobs digest 2026-12-08: 1 new match (63 postings scanned, 1 matched your profile)
+Jobs digest 2026-12-09: 1 new match (66 postings scanned, 1 matched your profile)
 
- 1. Manager, RevOps Business Automation (AI Workflows & GTM Systems)
-    Twilio · weworkremotely · 2026-12-08 · Anywhere in the World
+ 1. Senior Project Manager, Automation & AI Transformation
+    Ensono · remoteok · 2026-12-08 · Europe
     score 8: automation (title) +6, ai (title) +2
-    https://weworkremotely.com/remote-jobs/twilio-manager-revops-business-automation-ai-workflows-gtm-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+    https://remoteOK.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743
 
 [dry run] nothing sent, store digest.sqlite untouched; channels: telegram
