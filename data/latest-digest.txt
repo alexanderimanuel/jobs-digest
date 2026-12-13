@@ -1,11 +1,6 @@
-Jobs digest 2026-12-12: 2 new matches (56 postings scanned, 2 matched your profile)
+Jobs digest 2026-12-13: 1 new match (51 postings scanned, 1 matched your profile)
 
- 1. Senior Project Manager, Automation & AI Transformation
-    Ensono · remoteok · 2026-12-08 · Europe
-    score 8: automation (title) +6, ai (title) +2
-    https://remoteOK.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743
-
- 2. Technical Support Engineer Contract
+ 1. Technical Support Engineer Contract
     CertifyOS · remoteok · 2026-12-10 · Bengaluru
     score 6: python +3, api +1, contract (title) +2
     https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829
