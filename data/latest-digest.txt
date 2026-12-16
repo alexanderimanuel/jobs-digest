@@ -1,6 +1,16 @@
-Jobs digest 2026-12-15: 1 new match (59 postings scanned, 1 matched your profile)
+Jobs digest 2026-12-16: 3 new matches (57 postings scanned, 3 matched your profile)
 
- 1. Technical Support Engineer Contract
+ 1. Lead Engineer - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales
+    BrowserStack · remoteok · 2026-12-15 · Asia
+    score 6: automation (title) +6
+    https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989
+
+ 2. Senior SDE - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales |
+    BrowserStack · remoteok · 2026-12-15 · Asia
+    score 6: automation (title) +6
+    https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002
+
+ 3. Technical Support Engineer Contract
     CertifyOS · remoteok · 2026-12-10 · Bengaluru
     score 6: python +3, api +1, contract (title) +2
     https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829
