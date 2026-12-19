@@ -1,16 +1,21 @@
-Jobs digest 2026-12-18: 3 new matches (60 postings scanned, 3 matched your profile)
+Jobs digest 2026-12-19: 4 new matches (56 postings scanned, 4 matched your profile)
 
- 1. SDE II Frontend (Contract)
+ 1. Senior Backend Engineer (Python), AI Platform: AI Model Services
+    GitLab · remoteok · 2026-12-18 · EMEA
+    score 8: python (title) +6, ai (title) +2
+    https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129
+
+ 2. SDE II Frontend (Contract)
     Netomi · remoteok · 2026-12-17 · Canada Only
     score 6: automation +3, ai +1, contract (title) +2
     https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086
 
- 2. Lead Engineer - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales
+ 3. Lead Engineer - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales
     BrowserStack · remoteok · 2026-12-15 · Asia
     score 6: automation (title) +6
     https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989
 
- 3. Senior SDE - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales |
+ 4. Senior SDE - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales |
     BrowserStack · remoteok · 2026-12-15 · Asia
     score 6: automation (title) +6
     https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002
