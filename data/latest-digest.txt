@@ -1,23 +1,38 @@
-Jobs digest 2026-12-19: 4 new matches (56 postings scanned, 4 matched your profile)
+Jobs digest 2026-12-20: 7 new matches (58 postings scanned, 7 matched your profile)
 
- 1. Senior Backend Engineer (Python), AI Platform: AI Model Services
+ 1. Python Coding AI Trainer
+    Code4AI · weworkremotely · 2026-12-19 · Anywhere in the World
+    score 9: python (title) +6, ai (title) +2, contract +1
+    https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs
+
+ 2. Senior Backend Engineer (Python), AI Platform: AI Model Services
     GitLab · remoteok · 2026-12-18 · EMEA
     score 8: python (title) +6, ai (title) +2
     https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129
 
- 2. SDE II Frontend (Contract)
+ 3. SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales
+    BrowserStack · remoteok · 2026-12-18 · Asia
+    score 6: automation (title) +6
+    https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234
+
+ 4. SDE II Frontend (Contract)
     Netomi · remoteok · 2026-12-17 · Canada Only
     score 6: automation +3, ai +1, contract (title) +2
     https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086
 
- 3. Lead Engineer - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales
+ 5. Lead Engineer - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales
     BrowserStack · remoteok · 2026-12-15 · Asia
     score 6: automation (title) +6
     https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989
 
- 4. Senior SDE - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales |
+ 6. Senior SDE - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales |
     BrowserStack · remoteok · 2026-12-15 · Asia
     score 6: automation (title) +6
     https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002
+
+ 7. LLM Engineer — Post-Training (Remote - Turkey)
+    EverAI · weworkremotely · 2026-12-19 · EMEA Only
+    score 5: llm (title) +4, ai +1
+    https://weworkremotely.com/remote-jobs/everai-llm-engineer-post-training-remote-turkey?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
 [dry run] nothing sent, store digest.sqlite untouched; channels: telegram
