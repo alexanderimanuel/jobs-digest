@@ -1,4 +1,4 @@
-Jobs digest 2026-12-21: 7 new matches (57 postings scanned, 7 matched your profile)
+Jobs digest 2026-12-22: 4 new matches (61 postings scanned, 4 matched your profile)
 
  1. Python Coding AI Trainer
     Code4AI · weworkremotely · 2026-12-19 · Anywhere in the World
@@ -19,20 +19,5 @@ Jobs digest 2026-12-21: 7 new matches (57 postings scanned, 7 matched your profi
     Lemon.io · remotive · 2026-12-18 · USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)
     score 7: python +3, automation +3, ai +1
     https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138
-
- 5. SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales
-    BrowserStack · remoteok · 2026-12-18 · Asia
-    score 6: automation (title) +6
-    https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234
-
- 6. SDE II Frontend (Contract)
-    Netomi · remoteok · 2026-12-17 · Canada Only
-    score 6: automation +3, ai +1, contract (title) +2
-    https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086
-
- 7. LLM Engineer — Post-Training (Remote - Turkey)
-    EverAI · weworkremotely · 2026-12-19 · EMEA Only
-    score 5: llm (title) +4, ai +1
-    https://weworkremotely.com/remote-jobs/everai-llm-engineer-post-training-remote-turkey?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
 
 [dry run] nothing sent, store digest.sqlite untouched; channels: telegram
