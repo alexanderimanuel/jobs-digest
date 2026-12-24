@@ -1,16 +1,21 @@
-Jobs digest 2026-12-23: 3 new matches (64 postings scanned, 3 matched your profile)
+Jobs digest 2026-12-24: 4 new matches (67 postings scanned, 4 matched your profile)
 
  1. Python Coding AI Trainer
     Code4AI · weworkremotely · 2026-12-19 · Anywhere in the World
     score 9: python (title) +6, ai (title) +2, contract +1
     https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs
 
- 2. Staff Backend Engineer (Python), AI Platform: Evaluations
+ 2. Staff Product Designer, AI Automations and Events
+    GitLab · weworkremotely · 2026-12-23 · EMEA Only
+    score 8: automation (title) +6, ai (title) +2
+    https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs
+
+ 3. Staff Backend Engineer (Python), AI Platform: Evaluations
     GitLab · remoteok · 2026-12-20 · North America
     score 8: python (title) +6, ai (title) +2
     https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294
 
- 3. Senior React Full-stack Developer
+ 4. Senior React Full-stack Developer
     Lemon.io · remotive · 2026-12-18 · USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)
     score 7: python +3, automation +3, ai +1
     https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138
