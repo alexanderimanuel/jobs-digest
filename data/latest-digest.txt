@@ -1,13 +1,8 @@
-Jobs digest 2026-12-30: 2 new matches (59 postings scanned, 2 matched your profile)
+Jobs digest 2026-12-31: 1 new match (55 postings scanned, 1 matched your profile)
 
- 1. Staff Product Designer, AI Automations and Events
-    GitLab · weworkremotely · 2026-12-23 · EMEA Only
-    score 8: automation (title) +6, ai (title) +2
-    https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs
-
- 2. Program Manager, Customer Data & AI Enablement
-    Thomson Reuters · remoteok · 2026-12-25 · Canada Only
-    score 5: automation +3, ai (title) +2
-    https://remoteOK.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529
+ 1. Senior Backend Developer (Python)
+    Proxify AB · weworkremotely · 2026-12-30 · Anywhere in the World
+    score 6: python (title) +6
+    https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-12?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
 
 [dry run] nothing sent, store digest.sqlite untouched; channels: telegram
